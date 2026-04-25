@@ -9,7 +9,7 @@ rag-project/
 ├── requirements.txt
 │
 ├── run_exeriment.ipynb
-├── parsing.py
+├── parsing.js
 ├── dataset_processing.py
 ├── retriever.py
 ├── generator.py
